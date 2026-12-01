@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f4a3c">
+<title>上架助手 · 陈政欣的书房</title>
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --green:#2f4a3c; --green-2:#3c5c4a; --paper:#f7f4ec; --paper-2:#efeadd;
+    --ink:#232823; --muted:#6b7169; --line:#dcd5c4; --gold:#c4b28a; --danger:#a4432f;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:15px;line-height:1.65;-webkit-text-size-adjust:100%}
+  .topbar{background:var(--green);color:#f3ede0}
+  .topbar .wrap{max-width:720px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:12px}
+  .topbar a{color:#d9cfb8;text-decoration:none;font-size:14px}
+  .topbar h1{font-size:16px;font-weight:600;margin:0;flex:1}
+  .wrap{max-width:720px;margin:0 auto;padding:0 18px 80px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:18px;margin:18px 0;box-shadow:0 1px 3px rgba(35,40,35,.05)}
+  .card h2{font-size:15px;margin:0 0 4px;color:var(--green);letter-spacing:.02em}
+  .card .hint{font-size:12.5px;color:var(--muted);margin:0 0 14px;line-height:1.6}
+  label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+  label b{color:var(--danger);font-weight:400}
+  input[type=text],input[type=password],input[type=number],select,textarea{
+    width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;
+    background:#fdfcf9;font-size:15px;font-family:inherit;color:var(--ink)}
+  textarea{min-height:84px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(47,74,60,.25);border-color:var(--green-2)}
+  input[type=file]{width:100%;font-size:13px;padding:8px 0}
+  .row{display:flex;gap:12px}
+  .row>div{flex:1;min-width:0}
+  .btn{appearance:none;border:0;border-radius:8px;background:var(--green);color:#f6f2e6;
+    font-size:15px;font-family:inherit;padding:12px 20px;cursor:pointer;letter-spacing:.02em}
+  .btn:active{transform:translateY(1px)}
+  .btn[disabled]{opacity:.5;cursor:not-allowed}
+  .btn.ghost{background:transparent;color:var(--green);border:1px solid var(--line)}
+  .btn.sm{padding:8px 14px;font-size:13.5px}
+  .actions{display:flex;gap:10px;align-items:center;margin-top:20px;flex-wrap:wrap}
+  .state{font-size:12.5px;color:var(--muted)}
+  .state.ok{color:#2f6b45}
+  .state.bad{color:var(--danger)}
+  #log{background:#20281f;color:#d7e2ce;border-radius:10px;padding:14px;
+    font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.7;
+    max-height:320px;overflow:auto;white-space:pre-wrap;word-break:break-all;display:none}
+  #log .e{color:#f0a08e}
+  #log .s{color:#a8d8a0}
+  .tip{background:#fdf8e8;border:1px solid #eadfb8;border-radius:10px;padding:12px 14px;
+    font-size:13px;color:#6b5f3a;line-height:1.7;margin:0 0 16px}
+  .tip b{color:#4d4425}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:520px){.grid2{grid-template-columns:1fr}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a href="index.html">← 书目</a>
+    <h1>上架助手</h1>
+    <span id="countTop" class="state" style="color:#bfae8b"></span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="card">
+    <h2>第一步 · 连接 GitHub</h2>
+    <p class="hint">这本机专用的小工具。访问令牌只保存在这台设备的浏览器里，不会发到任何别的地方，也不会写进网站文件。</p>
+    <div class="tip">
+      <b>需要一个 classic token：</b>GitHub → Settings → Developer settings → Personal access tokens (classic) → Generate new token，只勾 <b>repo</b> 这一项。粘贴到下面，点「验证并连接」。用完可以随时去 GitHub 删掉。
+    </div>
+    <label>访问令牌（ghp_ 开头）</label>
+    <input type="password" id="token" placeholder="ghp_xxxxxxxxxxxxxxxx" autocomplete="off" spellcheck="false">
+    <div class="actions">
+      <button class="btn sm" id="btnConnect" type="button">验证并连接</button>
+      <button class="btn ghost sm" id="btnForget" type="button">忘记令牌</button>
+      <span class="state" id="tokenState">未连接</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>第二步 · 填书目</h2>
+    <p class="hint">带 <b>*</b> 的必填。编号只能用英文小写字母、数字和短横线，全站不能重复。</p>
+
+    <div class="grid2">
+      <div>
+        <label>编号 id <b>*</b></label>
+        <input type="text" id="fId" placeholder="stiletto">
+      </div>
+      <div>
+        <label>栏目 <b>*</b></label>
+        <select id="fType"></select>
+      </div>
+    </div>
+
+    <label>书名 <b>*</b></label>
+    <input type="text" id="fTitle" placeholder="杀手">
+
+    <label>副标题</label>
+    <input type="text" id="fSubtitle" placeholder="翻译长篇小说（影印本）">
+
+    <div class="grid2">
+      <div>
+        <label>年份</label>
+        <input type="text" id="fYear" placeholder="2026年">
+      </div>
+      <div>
+        <label>语言</label>
+        <input type="text" id="fLang" value="中文">
+      </div>
+    </div>
+
+    <label>简介</label>
+    <textarea id="fDesc" placeholder="一两句话说清这本书是什么。会显示在详情页。"></textarea>
+
+    <label>标签（逗号分隔）</label>
+    <input type="text" id="fTags" placeholder="翻译, 长篇小说, 影印本">
+
+    <label>封面图 <b>*</b>　<span style="color:#8b9188">竖图最好，宽 600–800 像素</span></label>
+    <input type="file" id="fCover" accept="image/jpeg,image/png,image/webp">
+
+    <label>正文文件 <b>*</b>　<span style="color:#8b9188">.epub 或 .pdf，单个不超过 90MB</span></label>
+    <input type="file" id="fBody" accept=".epub,.pdf,application/epub+zip,application/pdf">
+
+    <div class="actions">
+      <button class="btn" id="btnSubmit" type="button" disabled>上架</button>
+      <span class="state" id="submitState">先连接 GitHub</span>
+    </div>
+  </div>
+
+  <div id="log"></div>
+
+</main>
+
+<script>
+(function () {
+  var OWNER = "tcsin48-byte";
+  var REPO = "my-books";
+  var BRANCH = "main";
+  var BOOKS = "data/books.json";
+  var KEY = "wb.gh.token";
+
+  var token = "";
+  var sections = [];
+  var logs = document.getElementById("log");
+
+  function $(id) { return document.getElementById(id); }
+  function log(msg, cls) {
+    logs.style.display = "block";
+    var span = document.createElement("div");
+    if (cls) span.className = cls;
+    span.textContent = msg;
+    logs.appendChild(span);
+    logs.scrollTop = logs.scrollHeight;
+  }
+  function setState(el, text, kind) {
+    el.textContent = text;
+    el.className = "state" + (kind ? " " + kind : "");
+  }
+
+  async function gh(path, opts) {
+    opts = opts || {};
+    var res = await fetch("https://api.github.com" + path, {
+      method: opts.method || "GET",
+      headers: {
+        "Authorization": "Bearer " + token,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      },
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    });
+    var text = await res.text();
+    var data = null;
+    try { data = text ? JSON.parse(text) : null; } catch (e) { data = { raw: text }; }
+    if (!res.ok) {
+      var err = new Error((data && data.message) || ("HTTP " + res.status));
+      err.status = res.status;
+      err.data = data;
+      throw err;
+    }
+    return { data: data, headers: res.headers };
+  }
+
+  function b64ToText(b64) {
+    var bin = atob(String(b64).replace(/\s/g, ""));
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder("utf-8").decode(bytes);
+  }
+  function textToB64(str) {
+    var bytes = new TextEncoder().encode(str);
+    var bin = "";
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+  function fileToB64(file) {
+    return new Promise(function (resolve, reject) {
+      var r = new FileReader();
+      r.onload = function () {
+        var s = String(r.result);
+        resolve(s.slice(s.indexOf(",") + 1));
+      };
+      r.onerror = reject;
+      r.readAsDataURL(file);
+    });
+  }
+  function today() {
+    var d = new Date();
+    var m = String(d.getMonth() + 1).padStart(2, "0");
+    var day = String(d.getDate()).padStart(2, "0");
+    return d.getFullYear() + "-" + m + "-" + day;
+  }
+  function slugExt(name) {
+    var m = /\.([a-z0-9]+)$/i.exec(name || "");
+    return m ? "." + m[1].toLowerCase() : "";
+  }
+
+  /* ── 连接 ── */
+  async function connect(silent) {
+    token = ($("token").value || "").trim() || localStorage.getItem(KEY) || "";
+    if (!token) { setState($("tokenState"), "请填令牌", "bad"); return; }
+    setState($("tokenState"), "验证中…");
+    try {
+      var me = await gh("/user");
+      var scopes = (me.headers.get("x-oauth-scopes") || "").toLowerCase();
+      if (scopes.indexOf("repo") === -1) {
+        setState($("tokenState"), "令牌缺少 repo 权限", "bad");
+        log("这个令牌的权限是「" + (scopes || "无") + "」，没有 repo，写不了文件。请重新生成并勾选 repo。", "e");
+        return;
+      }
+      localStorage.setItem(KEY, token);
+      setState($("tokenState"), "已连接 · " + me.data.login, "ok");
+      $("btnSubmit").disabled = false;
+      setState($("submitState"), "可以上架");
+      if (!silent) log("已连接 GitHub，账号 " + me.data.login + "（权限 " + scopes + "）", "s");
+      await loadBooks();
+    } catch (e) {
+      setState($("tokenState"), "连接失败：" + e.message, "bad");
+      log("连接失败：" + e.message, "e");
+      if (e.status === 401) log("令牌无效或已撤销，请重新生成。", "e");
+    }
+  }
+
+  async function loadBooks() {
+    try {
+      var r = await gh("/repos/" + OWNER + "/" + REPO + "/contents/" + BOOKS + "?ref=" + BRANCH);
+      var json = JSON.parse(b64ToText(r.data.content));
+      $("countTop").textContent = "现 " + json.length + " 本";
+      var site = await fetch("data/site.json", { cache: "no-cache" }).then(function (x) { return x.json(); });
+      sections = (site && site.sections) || [];
+      var sel = $("fType");
+      sel.innerHTML = "";
+      sections.forEach(function (s) {
+        var o = document.createElement("option");
+        o.value = s; o.textContent = s;
+        sel.appendChild(o);
+      });
+      log("书目读取成功，现有 " + json.length + " 本；栏目 " + sections.length + " 个。", "s");
+    } catch (e) {
+      log("读取书目失败：" + e.message, "e");
+    }
+  }
+
+  /* ── 上架 ── */
+  async function submit() {
+    if (!token) { log("先连接 GitHub。", "e"); return; }
+    var id = ($("fId").value || "").trim();
+    var title = ($("fTitle").value || "").trim();
+    var cover = $("fCover").files[0];
+    var body = $("fBody").files[0];
+
+    if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) { log("编号只能用英文小写字母、数字、短横线，且不能以短横线开头。", "e"); return; }
+    if (!title) { log("书名不能空。", "e"); return; }
+    if (!$("fType").value) { log("请选择栏目。", "e"); return; }
+    if (!cover) { log("请选择封面图。", "e"); return; }
+    if (!body) { log("请选择正文文件（.epub 或 .pdf）。", "e"); return; }
+
+    var isPdf = /\.pdf$/i.test(body.name);
+    var bodyPath = "media/" + id + (isPdf ? ".pdf" : ".epub");
+    var coverPath = "media/" + id + "-cover" + (slugExt(cover.name) || ".jpg");
+
+    $("btnSubmit").disabled = true;
+    setState($("submitState"), "处理中…");
+
+    try {
+      log("— 开始上架《" + title + "》—");
+
+      /* 1. 取现有书目与 HEAD */
+      var cur = await gh("/repos/" + OWNER + "/" + REPO + "/contents/" + BOOKS + "?ref=" + BRANCH);
+      var books = JSON.parse(b64ToText(cur.data.content));
+      if (books.some(function (b) { return b.id === id; })) {
+        throw new Error("编号 " + id + " 已存在，换一个，或先到书目里删掉旧的。");
+      }
+      var head = await gh("/repos/" + OWNER + "/" + REPO + "/git/ref/heads/" + BRANCH);
+      var headSha = head.data.object.sha;
+      var headCommit = await gh("/repos/" + OWNER + "/" + REPO + "/git/commits/" + headSha);
+      var baseTree = headCommit.data.tree.sha;
+      log("HEAD " + headSha.slice(0, 8) + "，现有 " + books.length + " 本");
+
+      /* 2. 上传两个二进制文件 */
+      log("上传封面：" + coverPath + "（" + Math.round(cover.size / 1024) + " KB）");
+      var coverBlob = await gh("/repos/" + OWNER + "/" + REPO + "/git/blobs", {
+        method: "POST", body: { content: await fileToB64(cover), encoding: "base64" }
+      });
+      log("上传正文：" + bodyPath + "（" + (body.size / 1048576).toFixed(1) + " MB）");
+      var bodyBlob = await gh("/repos/" + OWNER + "/" + REPO + "/git/blobs", {
+        method: "POST", body: { content: await fileToB64(body), encoding: "base64" }
+      });
+
+      /* 3. 书目 */
+      var tags = ($("fTags").value || "").split(/[,，]/).map(function (s) { return s.trim(); }).filter(Boolean);
+      var entry = { id: id, title: title };
+      var sub = ($("fSubtitle").value || "").trim();
+      if (sub) entry.subtitle = sub;
+      entry.type = $("fType").value;
+      if (($("fYear").value || "").trim()) entry.year = $("fYear").value.trim();
+      if (($("fLang").value || "").trim()) entry.lang = $("fLang").value.trim();
+      if (tags.length) entry.tags = tags;
+      entry.cover = coverPath;
+      if (($("fDesc").value || "").trim()) entry.desc = $("fDesc").value.trim();
+      if (isPdf) entry.pdf = bodyPath; else entry.epub = bodyPath;
+      entry.size = body.size;
+      entry.updated = today();
+
+      books.unshift(entry);
+      var booksJson = JSON.stringify(books, null, 2) + "\n";
+      var booksBlob = await gh("/repos/" + OWNER + "/" + REPO + "/git/blobs", {
+        method: "POST", body: { content: textToB64(booksJson), encoding: "base64" }
+      });
+
+      /* 4. tree + commit + 移动分支 */
+      var tree = await gh("/repos/" + OWNER + "/" + REPO + "/git/trees", {
+        method: "POST",
+        body: {
+          base_tree: baseTree,
+          tree: [
+            { path: coverPath, mode: "100644", type: "blob", sha: coverBlob.data.sha },
+            { path: bodyPath, mode: "100644", type: "blob", sha: bodyBlob.data.sha },
+            { path: BOOKS, mode: "100644", type: "blob", sha: booksBlob.data.sha }
+          ]
+        }
+      });
+      var commit = await gh("/repos/" + OWNER + "/" + REPO + "/git/commits", {
+        method: "POST",
+        body: { message: "上架《" + title + "》（" + id + "）", tree: tree.data.sha, parents: [headSha] }
+      });
+      await gh("/repos/" + OWNER + "/" + REPO + "/git/refs/heads/" + BRANCH, {
+        method: "PATCH", body: { sha: commit.data.sha }
+      });
+
+      log("提交成功：" + commit.data.sha.slice(0, 8), "s");
+      log("书目现在 " + books.length + " 本。GitHub Pages 大约 1–2 分钟后更新。", "s");
+      setState($("submitState"), "已上架，等 1–2 分钟", "ok");
+      $("countTop").textContent = "现 " + books.length + " 本";
+      ["fId", "fTitle", "fSubtitle", "fYear", "fDesc", "fTags"].forEach(function (k) { $(k).value = ""; });
+      $("fCover").value = ""; $("fBody").value = "";
+      $("btnSubmit").disabled = false;
+    } catch (e) {
+      log("失败：" + e.message, "e");
+      if (e.status === 404) log("404 通常是令牌没有写权限，或被当成路径不存在。先确认令牌权限是 repo。", "e");
+      setState($("submitState"), "失败，见日志", "bad");
+      $("btnSubmit").disabled = false;
+    }
+  }
+
+  /* ── 事件 ── */
+  $("btnConnect").addEventListener("click", function () { connect(false); });
+  $("btnForget").addEventListener("click", function () {
+    localStorage.removeItem(KEY);
+    token = "";
+    $("token").value = "";
+    setState($("tokenState"), "已清除", "");
+    $("btnSubmit").disabled = true;
+    setState($("submitState"), "先连接 GitHub");
+    log("已从本机清除令牌。", "s");
+  });
+  $("btnSubmit").addEventListener("click", submit);
+
+  (async function boot() {
+    var saved = localStorage.getItem(KEY);
+    if (saved) {
+      $("token").value = saved;
+      await connect(true);
+    } else {
+      fetch("data/site.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (s) {
+        var sel = $("fType");
+        ((s && s.sections) || []).forEach(function (x) {
+          var o = document.createElement("option");
+          o.value = x; o.textContent = x;
+          sel.appendChild(o);
+        });
+      }).catch(function () {});
+    }
+  })();
+})();
+</script>
+</body>
+</html>
