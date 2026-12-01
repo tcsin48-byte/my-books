@@ -85,7 +85,7 @@
 
   <div class="card">
     <h2>第二步 · 填书目</h2>
-    <p class="hint">带 <b>*</b> 的必填。编号只能用英文小写字母、数字和短横线，全站不能重复。</p>
+    <p class="hint">带 <b>*</b> 的必填。编号只能用英文小写字母、数字和短横线，全站不能重复。栏目可以从列表里选，也可以直接填一个新的名字——填新名字就会在首页多出一个栏目。</p>
 
     <div class="grid2">
       <div>
@@ -94,7 +94,8 @@
       </div>
       <div>
         <label>栏目 <b>*</b></label>
-        <select id="fType"></select>
+        <input type="text" id="fType" list="typeList" placeholder="选一个，或直接填新栏目名">
+        <datalist id="typeList"></datalist>
       </div>
     </div>
 
@@ -251,18 +252,29 @@
       var r = await gh("/repos/" + OWNER + "/" + REPO + "/contents/" + BOOKS + "?ref=" + BRANCH);
       var json = JSON.parse(b64ToText(r.data.content));
       $("countTop").textContent = "现 " + json.length + " 本";
-      var site = await fetch("data/site.json", { cache: "no-cache" }).then(function (x) { return x.json(); });
-      sections = (site && site.sections) || [];
-      var sel = $("fType");
-      sel.innerHTML = "";
-      sections.forEach(function (s) {
-        var o = document.createElement("option");
-        o.value = s; o.textContent = s;
-        sel.appendChild(o);
-      });
-      log("书目读取成功，现有 " + json.length + " 本；栏目 " + sections.length + " 个。", "s");
+      log("书目读取成功，现有 " + json.length + " 本。", "s");
     } catch (e) {
       log("读取书目失败：" + e.message, "e");
+    }
+    await fillTypes();
+  }
+
+  /* 栏目候选：读不到也不影响上架，可以直接手填 */
+  async function fillTypes() {
+    var list = $("typeList");
+    if (!list) return;
+    try {
+      var site = await fetch("data/site.json", { cache: "no-cache" }).then(function (x) { return x.json(); });
+      sections = (site && site.sections) || [];
+      list.innerHTML = "";
+      sections.forEach(function (s) {
+        var o = document.createElement("option");
+        o.value = s;
+        list.appendChild(o);
+      });
+      log("栏目候选 " + sections.length + " 个。", "s");
+    } catch (e) {
+      log("栏目列表读取失败（不影响上架，栏目可手填）：" + e.message, "e");
     }
   }
 
@@ -387,14 +399,7 @@
       $("token").value = saved;
       await connect(true);
     } else {
-      fetch("data/site.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (s) {
-        var sel = $("fType");
-        ((s && s.sections) || []).forEach(function (x) {
-          var o = document.createElement("option");
-          o.value = x; o.textContent = x;
-          sel.appendChild(o);
-        });
-      }).catch(function () {});
+      await fillTypes();
     }
   })();
 })();
