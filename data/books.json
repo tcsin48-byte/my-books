@@ -1,5 +1,21 @@
 [
   {
+    "id": "yysg",
+    "title": "一叶小舟",
+    "subtitle": "散文集",
+    "type": "叶蕾丛书",
+    "year": "1999年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/yysg-cover.jpg",
+    "desc": "大马福联会学术文艺丛书",
+    "epub": "media/yysg.epub",
+    "size": 322944,
+    "updated": "2026-12-01"
+  },
+  {
     "id": "xfrjy",
     "title": "像风的记忆",
     "subtitle": "散文集",
