@@ -1,5 +1,21 @@
 [
   {
+    "id": "xfrjy",
+    "title": "像风的记忆",
+    "subtitle": "散文集",
+    "type": "叶蕾丛书",
+    "year": "1998年",
+    "lang": "中文",
+    "tags": [
+      "散文叙述"
+    ],
+    "cover": "media/xfrjy-cover.jpg",
+    "desc": "珠崖文学奖丛书之四    雪隆海南会馆出版",
+    "epub": "media/xfrjy.epub",
+    "size": 264596,
+    "updated": "2026-12-01"
+  },
+  {
     "id": "meidecj",
     "title": "闰的错觉",
     "subtitle": "短篇小说集",
