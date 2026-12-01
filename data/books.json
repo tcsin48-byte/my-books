@@ -1,5 +1,18 @@
 [
   {
+    "id": "meidecj",
+    "title": "闰的错觉",
+    "subtitle": "短篇小说集",
+    "type": "叶蕾丛书",
+    "year": "1998年",
+    "lang": "中文",
+    "cover": "media/meidecj-cover.jpg",
+    "desc": "德麟文丛（第三辑）10  彩虹出版社出版",
+    "epub": "media/meidecj.epub",
+    "size": 285243,
+    "updated": "2026-12-01"
+  },
+  {
     "id": "nirenxin",
     "title": "女人心",
     "subtitle": "散文集",
