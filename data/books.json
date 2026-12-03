@@ -1,5 +1,21 @@
 [
   {
+    "id": "hxtg",
+    "title": "海峡传奇",
+    "subtitle": "南洋华族历史电影剧本",
+    "type": "纯电子书",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "电影剧本"
+    ],
+    "cover": "media/hxtg-cover.jpg",
+    "desc": "改编处历史小说《青云亭传奇》原著：郑良树博士   编剧：陈政欣",
+    "epub": "media/hxtg.epub",
+    "size": 166931,
+    "updated": "2026-12-03"
+  },
+  {
     "id": "rccdlf",
     "title": "冷场中的裸魂",
     "subtitle": "悼念宋子衡文集",
