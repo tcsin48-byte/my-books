@@ -1,5 +1,21 @@
 [
   {
+    "id": "wxsx",
+    "title": "五十一点六三巴仙",
+    "subtitle": "微型小说集（未出版）",
+    "type": "纯电子书",
+    "year": "2015年",
+    "lang": "中文",
+    "tags": [
+      "微型小说集"
+    ],
+    "cover": "media/wxsx-cover.jpg",
+    "desc": "编辑好没出版的电子书",
+    "epub": "media/wxsx.epub",
+    "size": 218486,
+    "updated": "2026-12-03"
+  },
+  {
     "id": "hxtg",
     "title": "海峡传奇",
     "subtitle": "南洋华族历史电影剧本",
