@@ -1,5 +1,21 @@
 [
   {
+    "id": "rccdlf",
+    "title": "冷场中的裸魂",
+    "subtitle": "悼念宋子衡文集",
+    "type": "纯电子书",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "悼念文集"
+    ],
+    "cover": "media/rccdlf-cover.jpg",
+    "desc": "陈政欣编制     陈政欣电子书制作室",
+    "epub": "media/rccdlf.epub",
+    "size": 940756,
+    "updated": "2026-12-03"
+  },
+  {
     "id": "yysg",
     "title": "一叶小舟",
     "subtitle": "散文集",
