@@ -1,5 +1,21 @@
 [
   {
+    "id": "sbdb",
+    "title": "萧冰短篇",
+    "subtitle": "短篇小说集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1975年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/sbdb-cover.jpg",
+    "desc": "棕榈丛书 6    棕榈出版社",
+    "epub": "media/sbdb.epub",
+    "size": 1241863,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "ymsw",
     "title": "游牧散文",
     "type": "武吉（大山脚）丛书",
