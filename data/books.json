@@ -1,5 +1,21 @@
 [
   {
+    "id": "bgausw",
+    "title": "冰谷散文",
+    "subtitle": "散文集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1973年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/bgausw-cover.jpg",
+    "desc": "棕榈丛书 2  棕榈出版社",
+    "epub": "media/bgausw.epub",
+    "size": 1179226,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "sthdb",
     "title": "宋子衡短篇",
     "subtitle": "短篇小说集",
