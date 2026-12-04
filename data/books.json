@@ -1,5 +1,20 @@
 [
   {
+    "id": "whytb",
+    "title": "i温祥英短篇",
+    "type": "武吉（大山脚）丛书",
+    "year": "1974年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/whytb-cover.jpg",
+    "desc": "棕榈丛书 4   棕榈出版社",
+    "epub": "media/whytb.epub",
+    "size": 1101900,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "avoons",
     "title": "艾文诗",
     "subtitle": "新诗集",
