@@ -1,5 +1,20 @@
 [
   {
+    "id": "ymsw",
+    "title": "游牧散文",
+    "type": "武吉（大山脚）丛书",
+    "year": "1975年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/ymsw-cover.jpg",
+    "desc": "棕榈丛书 5   棕榈出版社",
+    "epub": "media/ymsw.epub",
+    "size": 1116082,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "whytb",
     "title": "i温祥英短篇",
     "type": "武吉（大山脚）丛书",
