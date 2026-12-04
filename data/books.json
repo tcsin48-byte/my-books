@@ -1,5 +1,18 @@
 [
   {
+    "id": "sthdb",
+    "title": "宋子衡短篇",
+    "subtitle": "短篇小说集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1972年",
+    "lang": "中文",
+    "cover": "media/sthdb-cover.jpg",
+    "desc": "棕榈丛书 1  棕榈出版社",
+    "epub": "media/sthdb.epub",
+    "size": 1716511,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "wxsx",
     "title": "五十一点六三巴仙",
     "subtitle": "微型小说集（未出版）",
