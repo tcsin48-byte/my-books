@@ -1,5 +1,21 @@
 [
   {
+    "id": "avoons",
+    "title": "艾文诗",
+    "subtitle": "新诗集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1973年",
+    "lang": "中文",
+    "tags": [
+      "新诗集"
+    ],
+    "cover": "media/avoons-cover.jpg",
+    "desc": "棕榈丛书 3  棕榈出版社",
+    "epub": "media/avoons.epub",
+    "size": 661394,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "bgausw",
     "title": "冰谷散文",
     "subtitle": "散文集",
