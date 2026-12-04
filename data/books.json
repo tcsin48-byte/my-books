@@ -1,5 +1,21 @@
 [
   {
+    "id": "mshc",
+    "title": "暮色中",
+    "subtitle": "短篇小说",
+    "type": "武吉（大山脚）丛书",
+    "year": "1978年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/mshc-cover.jpg",
+    "desc": "棕榈丛书 7   棕榈出版社",
+    "epub": "media/mshc.epub",
+    "size": 1122113,
+    "updated": "2026-12-04"
+  },
+  {
     "id": "sbdb",
     "title": "萧冰短篇",
     "subtitle": "短篇小说集",
