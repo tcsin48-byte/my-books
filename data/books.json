@@ -1,5 +1,21 @@
 [
   {
+    "id": "mlsatws15x",
+    "title": "马来西亚微型15家",
+    "subtitle": "微型小说选集",
+    "type": "马华文学丛书",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "微型小说选集"
+    ],
+    "cover": "media/mlsatws15x-cover.jpg",
+    "desc": "微型小说选集 马来西亚华文作家协会出版",
+    "epub": "media/mlsatws15x.epub",
+    "size": 362434,
+    "updated": "2026-12-06"
+  },
+  {
     "id": "mlsaws100",
     "title": "马来西亚微型100",
     "subtitle": "微型小说选集",
