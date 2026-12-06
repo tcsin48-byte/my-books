@@ -1,5 +1,20 @@
 [
   {
+    "id": "ssgdgs",
+    "title": "三叔公的故事",
+    "subtitle": "短篇小说比赛得奖作品集",
+    "type": "马华文学丛书",
+    "lang": "中文",
+    "tags": [
+      "得奖短篇小说集"
+    ],
+    "cover": "media/ssgdgs-cover.jpg",
+    "desc": "短篇小说比赛得奖作品集  威省客青文丛1",
+    "epub": "media/ssgdgs.epub",
+    "size": 4228596,
+    "updated": "2026-12-06"
+  },
+  {
     "id": "mshc",
     "title": "暮色中",
     "subtitle": "短篇小说",
