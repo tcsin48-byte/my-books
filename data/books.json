@@ -1,5 +1,21 @@
 [
   {
+    "id": "ndws",
+    "title": "1981年度文选",
+    "subtitle": "诗歌散文小说选集",
+    "type": "马华文学丛书",
+    "year": "1981年",
+    "lang": "中文",
+    "tags": [
+      "诗歌散文小说年度文选"
+    ],
+    "cover": "media/ndws-cover.jpg",
+    "desc": "威省客青文选2",
+    "epub": "media/ndws.epub",
+    "size": 3169800,
+    "updated": "2026-12-06"
+  },
+  {
     "id": "ssgdgs",
     "title": "三叔公的故事",
     "subtitle": "短篇小说比赛得奖作品集",
