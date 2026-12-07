@@ -1,5 +1,21 @@
 [
   {
+    "id": "xsxs",
+    "title": "小说小说",
+    "subtitle": "星洲日报 《小说小说》专栏",
+    "type": "纯电子书",
+    "year": "1991年",
+    "lang": "中文",
+    "tags": [
+      "专栏文章"
+    ],
+    "cover": "media/xsxs-cover.jpg",
+    "desc": "星洲日报专栏《小说小说》",
+    "epub": "media/xsxs.epub",
+    "size": 4816487,
+    "updated": "2026-12-07"
+  },
+  {
     "id": "hbzc",
     "title": "湖滨茶座",
     "subtitle": "中国报：专栏文章",
