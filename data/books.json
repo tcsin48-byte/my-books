@@ -1,5 +1,21 @@
 [
   {
+    "id": "gjsg1",
+    "title": "金石诗刊第一期",
+    "subtitle": "金石诗刊1",
+    "type": "纯电子书",
+    "year": "1988年4月",
+    "lang": "中文",
+    "tags": [
+      "金石诗刊系列1"
+    ],
+    "cover": "media/gjsg1-cover.jpg",
+    "desc": "金石诗刊创刊号",
+    "epub": "media/gjsg1.epub",
+    "size": 1047355,
+    "updated": "2026-12-07"
+  },
+  {
     "id": "xsxs",
     "title": "小说小说",
     "subtitle": "星洲日报 《小说小说》专栏",
