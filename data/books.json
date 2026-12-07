@@ -12,7 +12,7 @@
     "cover": "media/gjsg3-cover.jpg",
     "desc": "金石诗刊系列3",
     "epub": "media/gjsg3.epub",
-    "size": 2492542,
+    "size": 2515852,
     "updated": "2026-12-07"
   },
   {
@@ -28,7 +28,7 @@
     "cover": "media/gjsg2-cover.jpg",
     "desc": "金石诗刊系列2",
     "epub": "media/gjsg2.epub",
-    "size": 2735590,
+    "size": 2765292,
     "updated": "2026-12-07"
   },
   {
@@ -44,7 +44,7 @@
     "cover": "media/gjsg1-cover.jpg",
     "desc": "金石诗刊创刊号",
     "epub": "media/gjsg1.epub",
-    "size": 1047355,
+    "size": 1055047,
     "updated": "2026-12-07"
   },
   {
@@ -152,8 +152,8 @@
     "cover": "media/mshc-cover.jpg",
     "desc": "棕榈丛书 7   棕榈出版社",
     "epub": "media/mshc.epub",
-    "size": 1122113,
-    "updated": "2026-12-04"
+    "size": 1172023,
+    "updated": "2026-12-07"
   },
   {
     "id": "sbdb",
@@ -168,8 +168,8 @@
     "cover": "media/sbdb-cover.jpg",
     "desc": "棕榈丛书 6    棕榈出版社",
     "epub": "media/sbdb.epub",
-    "size": 1241863,
-    "updated": "2026-12-04"
+    "size": 1298027,
+    "updated": "2026-12-07"
   },
   {
     "id": "ymsw",
@@ -183,12 +183,12 @@
     "cover": "media/ymsw-cover.jpg",
     "desc": "棕榈丛书 5   棕榈出版社",
     "epub": "media/ymsw.epub",
-    "size": 1116082,
-    "updated": "2026-12-04"
+    "size": 1165651,
+    "updated": "2026-12-07"
   },
   {
     "id": "whytb",
-    "title": "i温祥英短篇",
+    "title": "温祥英短篇",
     "type": "武吉（大山脚）丛书",
     "year": "1974年",
     "lang": "中文",
@@ -198,8 +198,8 @@
     "cover": "media/whytb-cover.jpg",
     "desc": "棕榈丛书 4   棕榈出版社",
     "epub": "media/whytb.epub",
-    "size": 1101900,
-    "updated": "2026-12-04"
+    "size": 1148155,
+    "updated": "2026-12-07"
   },
   {
     "id": "avoons",
@@ -214,8 +214,8 @@
     "cover": "media/avoons-cover.jpg",
     "desc": "棕榈丛书 3  棕榈出版社",
     "epub": "media/avoons.epub",
-    "size": 661394,
-    "updated": "2026-12-04"
+    "size": 716740,
+    "updated": "2026-12-07"
   },
   {
     "id": "bgausw",
@@ -230,8 +230,8 @@
     "cover": "media/bgausw-cover.jpg",
     "desc": "棕榈丛书 2  棕榈出版社",
     "epub": "media/bgausw.epub",
-    "size": 1179226,
-    "updated": "2026-12-04"
+    "size": 1238359,
+    "updated": "2026-12-07"
   },
   {
     "id": "sthdb",
@@ -243,8 +243,8 @@
     "cover": "media/sthdb-cover.jpg",
     "desc": "棕榈丛书 1  棕榈出版社",
     "epub": "media/sthdb.epub",
-    "size": 1716511,
-    "updated": "2026-12-04"
+    "size": 1773506,
+    "updated": "2026-12-07"
   },
   {
     "id": "wxsx",
