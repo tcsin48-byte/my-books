@@ -1,5 +1,21 @@
 [
   {
+    "id": "gjsg2",
+    "title": "金石诗刊第二期",
+    "subtitle": "金石诗刊2",
+    "type": "纯电子书",
+    "year": "1988年8月",
+    "lang": "中文",
+    "tags": [
+      "金石诗刊2"
+    ],
+    "cover": "media/gjsg2-cover.jpg",
+    "desc": "金石诗刊系列2",
+    "epub": "media/gjsg2.epub",
+    "size": 2735590,
+    "updated": "2026-12-07"
+  },
+  {
     "id": "gjsg1",
     "title": "金石诗刊第一期",
     "subtitle": "金石诗刊1",
