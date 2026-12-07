@@ -1,5 +1,21 @@
 [
   {
+    "id": "gjsg3",
+    "title": "金石诗刊第三期",
+    "subtitle": "金石诗刊",
+    "type": "纯电子书",
+    "year": "1989年",
+    "lang": "中文",
+    "tags": [
+      "金石诗刊3"
+    ],
+    "cover": "media/gjsg3-cover.jpg",
+    "desc": "金石诗刊系列3",
+    "epub": "media/gjsg3.epub",
+    "size": 2492542,
+    "updated": "2026-12-07"
+  },
+  {
     "id": "gjsg2",
     "title": "金石诗刊第二期",
     "subtitle": "金石诗刊2",
