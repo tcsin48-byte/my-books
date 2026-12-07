@@ -1,1076 +1,1092 @@
 [
- {
-  "id": "mlsaws15",
-  "title": "马来西亚微型15家",
-  "subtitle": "微型小说选集",
-  "type": "马华文学丛书",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "微型小说选集"
-  ],
-  "cover": "media/mlsaws15-cover.jpg",
-  "desc": "微型小说选集   马来西亚华文作家协会出版",
-  "epub": "media/mlsaws15.epub",
-  "size": 866997,
-  "updated": "2026-12-06"
- },
- {
-  "id": "mlsaws100",
-  "title": "马来西亚微型100",
-  "subtitle": "微型小说选集",
-  "type": "马华文学丛书",
-  "year": "2010年",
-  "lang": "中文",
-  "cover": "media/mlsaws100-cover.jpg",
-  "desc": "马来西亚微型小说集  马来西亚华文作家协会出版",
-  "epub": "media/mlsaws100.epub",
-  "size": 362434,
-  "updated": "2026-12-06"
- },
- {
-  "id": "ndws",
-  "title": "1981年度文选",
-  "subtitle": "诗歌散文小说选集",
-  "type": "马华文学丛书",
-  "year": "1981年",
-  "lang": "中文",
-  "tags": [
-   "诗歌散文小说年度文选"
-  ],
-  "cover": "media/ndws-cover-2.jpg",
-  "desc": "威省客青文选2",
-  "epub": "media/ndws.epub",
-  "size": 3169800,
-  "updated": "2026-12-06"
- },
- {
-  "id": "ssgdgs",
-  "title": "三叔公的故事",
-  "subtitle": "短篇小说比赛得奖作品集",
-  "type": "马华文学丛书",
-  "lang": "中文",
-  "tags": [
-   "得奖短篇小说集"
-  ],
-  "cover": "media/ssgdgs-cover.jpg",
-  "desc": "短篇小说比赛得奖作品集  威省客青文丛1",
-  "epub": "media/ssgdgs.epub",
-  "size": 4228596,
-  "updated": "2026-12-06"
- },
- {
-  "id": "mshc",
-  "title": "暮色中",
-  "subtitle": "短篇小说",
-  "type": "武吉（大山脚）丛书",
-  "year": "1978年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说集"
-  ],
-  "cover": "media/mshc-cover.jpg",
-  "desc": "棕榈丛书 7   棕榈出版社",
-  "epub": "media/mshc.epub",
-  "size": 1122113,
-  "updated": "2026-12-04"
- },
- {
-  "id": "sbdb",
-  "title": "萧冰短篇",
-  "subtitle": "短篇小说集",
-  "type": "武吉（大山脚）丛书",
-  "year": "1975年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说集"
-  ],
-  "cover": "media/sbdb-cover.jpg",
-  "desc": "棕榈丛书 6    棕榈出版社",
-  "epub": "media/sbdb.epub",
-  "size": 1241863,
-  "updated": "2026-12-04"
- },
- {
-  "id": "ymsw",
-  "title": "游牧散文",
-  "type": "武吉（大山脚）丛书",
-  "year": "1975年",
-  "lang": "中文",
-  "tags": [
-   "散文集"
-  ],
-  "cover": "media/ymsw-cover.jpg",
-  "desc": "棕榈丛书 5   棕榈出版社",
-  "epub": "media/ymsw.epub",
-  "size": 1116082,
-  "updated": "2026-12-04"
- },
- {
-  "id": "whytb",
-  "title": "i温祥英短篇",
-  "type": "武吉（大山脚）丛书",
-  "year": "1974年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说集"
-  ],
-  "cover": "media/whytb-cover.jpg",
-  "desc": "棕榈丛书 4   棕榈出版社",
-  "epub": "media/whytb.epub",
-  "size": 1101900,
-  "updated": "2026-12-04"
- },
- {
-  "id": "avoons",
-  "title": "艾文诗",
-  "subtitle": "新诗集",
-  "type": "武吉（大山脚）丛书",
-  "year": "1973年",
-  "lang": "中文",
-  "tags": [
-   "新诗集"
-  ],
-  "cover": "media/avoons-cover.jpg",
-  "desc": "棕榈丛书 3  棕榈出版社",
-  "epub": "media/avoons.epub",
-  "size": 661394,
-  "updated": "2026-12-04"
- },
- {
-  "id": "bgausw",
-  "title": "冰谷散文",
-  "subtitle": "散文集",
-  "type": "武吉（大山脚）丛书",
-  "year": "1973年",
-  "lang": "中文",
-  "tags": [
-   "散文集"
-  ],
-  "cover": "media/bgausw-cover.jpg",
-  "desc": "棕榈丛书 2  棕榈出版社",
-  "epub": "media/bgausw.epub",
-  "size": 1179226,
-  "updated": "2026-12-04"
- },
- {
-  "id": "sthdb",
-  "title": "宋子衡短篇",
-  "subtitle": "短篇小说集",
-  "type": "武吉（大山脚）丛书",
-  "year": "1972年",
-  "lang": "中文",
-  "cover": "media/sthdb-cover.jpg",
-  "desc": "棕榈丛书 1  棕榈出版社",
-  "epub": "media/sthdb.epub",
-  "size": 1716511,
-  "updated": "2026-12-04"
- },
- {
-  "id": "wxsx",
-  "title": "五十一点六三巴仙",
-  "subtitle": "微型小说集（未出版）",
-  "type": "纯电子书",
-  "year": "2015年",
-  "lang": "中文",
-  "tags": [
-   "微型小说集"
-  ],
-  "cover": "media/wxsx-cover.jpg",
-  "desc": "编辑好没出版的电子书",
-  "epub": "media/wxsx.epub",
-  "size": 218486,
-  "updated": "2026-12-03"
- },
- {
-  "id": "hxtg",
-  "title": "海峡传奇",
-  "subtitle": "南洋华族历史电影剧本",
-  "type": "纯电子书",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "电影剧本"
-  ],
-  "cover": "media/hxtg-cover.jpg",
-  "desc": "改编处历史小说《青云亭传奇》原著：郑良树博士   编剧：陈政欣",
-  "epub": "media/hxtg.epub",
-  "size": 166931,
-  "updated": "2026-12-03"
- },
- {
-  "id": "rccdlf",
-  "title": "冷场中的裸魂",
-  "subtitle": "悼念宋子衡文集",
-  "type": "纯电子书",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "悼念文集"
-  ],
-  "cover": "media/rccdlf-cover.jpg",
-  "desc": "陈政欣编制     陈政欣电子书制作室",
-  "epub": "media/rccdlf.epub",
-  "size": 940756,
-  "updated": "2026-12-03"
- },
- {
-  "id": "yysg",
-  "title": "一叶小舟",
-  "subtitle": "散文集",
-  "type": "叶蕾丛书",
-  "year": "1999年",
-  "lang": "中文",
-  "tags": [
-   "散文集"
-  ],
-  "cover": "media/yysg-cover.jpg",
-  "desc": "大马福联会学术文艺丛书",
-  "epub": "media/yysg.epub",
-  "size": 322944,
-  "updated": "2026-12-01"
- },
- {
-  "id": "xfrjy",
-  "title": "像风的记忆",
-  "subtitle": "散文集",
-  "type": "叶蕾丛书",
-  "year": "1998年",
-  "lang": "中文",
-  "tags": [
-   "散文叙述"
-  ],
-  "cover": "media/xfrjy-cover.jpg",
-  "desc": "珠崖文学奖丛书之四    雪隆海南会馆出版",
-  "epub": "media/xfrjy.epub",
-  "size": 264596,
-  "updated": "2026-12-01"
- },
- {
-  "id": "meidecj",
-  "title": "闰的错觉",
-  "subtitle": "短篇小说集",
-  "type": "叶蕾丛书",
-  "year": "1998年",
-  "lang": "中文",
-  "cover": "media/meidecj-cover.jpg",
-  "desc": "德麟文丛（第三辑）10  彩虹出版社出版",
-  "epub": "media/meidecj.epub",
-  "size": 285243,
-  "updated": "2026-12-01"
- },
- {
-  "id": "nirenxin",
-  "title": "女人心",
-  "subtitle": "散文集",
-  "type": "叶蕾丛书",
-  "year": "1992年",
-  "lang": "中文",
-  "tags": [
-   "散文集"
-  ],
-  "cover": "media/nirenxin-cover.jpg",
-  "desc": "九十年代马华文学丛书24  马华华文作家协会出版",
-  "epub": "media/nirenxin.epub",
-  "size": 287419,
-  "updated": "2026-12-01"
- },
- {
-  "id": "mhwx-23",
-  "title": "《马华文学》第23期",
-  "subtitle": "网络版双月刊 · 2014年12月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-23-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第23期（2014 年 12 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第23期.epub",
-  "size": 807494,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-22",
-  "title": "《马华文学》第22期",
-  "subtitle": "网络版双月刊 · 2014年10月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-22-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第22期（2014 年 10 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第22期.epub",
-  "size": 965297,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-21",
-  "title": "《马华文学》第21期",
-  "subtitle": "网络版双月刊 · 2014年8月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-21-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第21期（2014 年 8 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第21期.epub",
-  "size": 875611,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-20",
-  "title": "《马华文学》第20期",
-  "subtitle": "网络版双月刊 · 2014年6月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-20-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第20期（2014 年 6 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第20期.epub",
-  "size": 788182,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-19",
-  "title": "《马华文学》第19期",
-  "subtitle": "网络版双月刊 · 2014年4月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-19-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第19期（2014 年 4 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第19期.epub",
-  "size": 1144898,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-18",
-  "title": "《马华文学》第18期",
-  "subtitle": "网络版双月刊 · 2014年2月",
-  "type": "《马华文学》网络版",
-  "year": "2014年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-18-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第18期（2014 年 2 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第18期.epub",
-  "size": 1132914,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-17",
-  "title": "《马华文学》第17期",
-  "subtitle": "网络版双月刊 · 2013年12月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-17-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第17期（2013 年 12 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第17期.epub",
-  "size": 1640620,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-16",
-  "title": "《马华文学》第16期",
-  "subtitle": "网络版双月刊 · 2013年10月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-16-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第16期（2013 年 10 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第16期.epub",
-  "size": 1091105,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-15",
-  "title": "《马华文学》第15期",
-  "subtitle": "网络版双月刊 · 2013年8月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-15-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第15期（2013 年 8 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第15期.epub",
-  "size": 1022914,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-14",
-  "title": "《马华文学》第14期",
-  "subtitle": "网络版双月刊 · 2013年6月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-14-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第14期（2013 年 6 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第14期.epub",
-  "size": 1584512,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-13",
-  "title": "《马华文学》第13期",
-  "subtitle": "网络版双月刊 · 2013年4月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-13-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第13期（2013 年 4 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第13期.epub",
-  "size": 1369761,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-12",
-  "title": "《马华文学》第12期",
-  "subtitle": "网络版双月刊 · 2013年2月",
-  "type": "《马华文学》网络版",
-  "year": "2013年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-12-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第12期（2013 年 2 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第12期.epub",
-  "size": 1044131,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-11",
-  "title": "《马华文学》第11期",
-  "subtitle": "网络版双月刊 · 2012年12月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-11-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第11期（2012 年 12 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第11期.epub",
-  "size": 1225413,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-10",
-  "title": "《马华文学》第10期",
-  "subtitle": "网络版双月刊 · 2012年10月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-10-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第10期（2012 年 10 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第10期.epub",
-  "size": 1452690,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-09",
-  "title": "《马华文学》第9期",
-  "subtitle": "网络版双月刊 · 2012年8月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-09-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第9期（2012 年 8 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第9期.epub",
-  "size": 955765,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-08",
-  "title": "《马华文学》第8期",
-  "subtitle": "网络版双月刊 · 2012年6月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-08-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第8期（2012 年 6 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第8期.epub",
-  "size": 1162332,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-07",
-  "title": "《马华文学》第7期",
-  "subtitle": "网络版双月刊 · 2012年4月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-07-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第7期（2012 年 4 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第7期.epub",
-  "size": 1285469,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-06",
-  "title": "《马华文学》第6期",
-  "subtitle": "网络版双月刊 · 2012年2月",
-  "type": "《马华文学》网络版",
-  "year": "2012年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-06-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第6期（2012 年 2 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第6期.epub",
-  "size": 1112414,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-05",
-  "title": "《马华文学》第5期",
-  "subtitle": "网络版双月刊 · 2011年12月",
-  "type": "《马华文学》网络版",
-  "year": "2011年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-05-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第5期（2011 年 12 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第5期.epub",
-  "size": 1056924,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-04",
-  "title": "《马华文学》第4期",
-  "subtitle": "网络版双月刊 · 2011年10月",
-  "type": "《马华文学》网络版",
-  "year": "2011年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-04-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第4期（2011 年 10 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第4期.epub",
-  "size": 618346,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-03",
-  "title": "《马华文学》第3期",
-  "subtitle": "网络版双月刊 · 2011年9月",
-  "type": "《马华文学》网络版",
-  "year": "2011年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-03-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第3期（2011 年 9 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第3期.epub",
-  "size": 538821,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-02",
-  "title": "《马华文学》第2期",
-  "subtitle": "网络版双月刊 · 2011年8月",
-  "type": "《马华文学》网络版",
-  "year": "2011年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-02-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第2期（2011 年 8 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版第2期.epub",
-  "size": 511976,
-  "updated": "2026-11-27"
- },
- {
-  "id": "mhwx-01",
-  "title": "《马华文学》创刊号",
-  "subtitle": "网络版双月刊 · 2011年7月",
-  "type": "《马华文学》网络版",
-  "year": "2011年",
-  "lang": "中文",
-  "tags": [
-   "马华文学",
-   "期刊",
-   "网络版"
-  ],
-  "cover": "media/mhwx-01-cover.jpg",
-  "desc": "马来西亚华文作家协会《马华文学》网络版双月刊创刊号（2011 年 7 月）。协会刊物原文在线阅读版。",
-  "epub": "media/马华文学网络版创刊号.epub",
-  "size": 575527,
-  "updated": "2026-11-27"
- },
- {
-  "id": "notice-2026-11-21",
-  "title": "书房文告 21-11-2026",
-  "subtitle": "第一阶段 18 本上线",
-  "type": "书房文告",
-  "year": "2026年",
-  "lang": "中文",
-  "tags": [
-   "书房文告",
-   "网站进度"
-  ],
-  "cover": "media/notice-2026-11-21-cover.jpg",
-  "desc": "私人网站《陈政欣的书房》构建框架 1.0 基本架构已经完成。18 本实体印刷本的封面相继亮相，第一阶段的 epub 电子书制作完成并全部上线，2026 年 11 月 21 日正式开放。接着将上载翻译作品、纯电子书，以及发表在报章而未成书的作品与资料。",
-  "pdf": "media/notice-2026-11-21.pdf",
-  "size": 48227,
-  "updated": "2026-11-26"
- },
- {
-  "id": "notice-2026-11-25",
-  "title": "书房文告 25-11-2026",
-  "subtitle": "五本翻译小说的来历",
-  "type": "书房文告",
-  "year": "2026年",
-  "lang": "中文",
-  "tags": [
-   "书房文告",
-   "翻译"
-  ],
-  "cover": "media/notice-2026-11-25-cover.jpg",
-  "desc": "80 年代翻译的五本美国通俗小说：《杀手》《赤裸的脸》《要不要告诉总统》《大骗局》《美国书商公会谋杀案》。前四本曾在《南洋商报》小说版连载，剪报影印成 epub，封面采用皇冠版（《赤裸的脸》用英文原版）；第五本因版权原因从未出版，以翻译文字版存入书房作纪念。译作笔名陈欣。",
-  "pdf": "media/notice-2026-11-25.pdf",
-  "size": 66151,
-  "updated": "2026-11-26"
- },
- {
-  "id": "stiletto",
-  "title": "杀手",
-  "subtitle": "翻译长篇小说（影印本）",
-  "type": "翻译作品",
-  "year": "1981年",
-  "lang": "中文",
-  "tags": [
-   "翻译",
-   "长篇小说",
-   "影印本"
-  ],
-  "cover": "media/stiletto-cover.jpg",
-  "desc": "皇冠丛书第807种　当代名著精选61。哈罗德·罗宾斯原著，南洋商报连载，剪报影印本。",
-  "epub": "media/stiletto.epub",
-  "size": 4072050,
-  "updated": "2026-11-25"
- },
- {
-  "id": "naked-face",
-  "title": "赤裸的脸",
-  "subtitle": "翻译长篇小说（影印本）",
-  "type": "翻译作品",
-  "year": "1982年",
-  "lang": "中文",
-  "tags": [
-   "翻译",
-   "长篇小说",
-   "影印本"
-  ],
-  "cover": "media/naked-face-cover.jpg",
-  "desc": "西德尼·谢尔顿原著，剪报影印本，南洋商报连载。",
-  "epub": "media/naked-face.epub",
-  "size": 4603963,
-  "updated": "2026-11-25"
- },
- {
-  "id": "tell-the-president",
-  "title": "要不要告诉总统",
-  "subtitle": "翻译长篇小说（影印本）",
-  "type": "翻译作品",
-  "year": "1983年",
-  "lang": "中文",
-  "tags": [
-   "翻译",
-   "长篇小说",
-   "影印本"
-  ],
-  "cover": "media/tell-the-president-cover.jpg",
-  "desc": "皇冠丛书第896种　当代名著精选131。杰弗里·阿切尔原著，南洋商报连载，剪报影印本。",
-  "epub": "media/tell-the-president.epub",
-  "size": 6237983,
-  "updated": "2026-11-25"
- },
- {
-  "id": "the-big-con",
-  "title": "大骗局",
-  "subtitle": "翻译长篇小说（影印本）",
-  "type": "翻译作品",
-  "year": "1986年",
-  "lang": "中文",
-  "tags": [
-   "翻译",
-   "长篇小说",
-   "影印本"
-  ],
-  "cover": "media/the-big-con-cover.jpg",
-  "desc": "皇冠丛书第1268种　当代名著精选301。杰弗里·阿切尔原著，南洋商报连载，剪报影印本。",
-  "epub": "media/the-big-con.epub",
-  "size": 6348619,
-  "updated": "2026-11-25"
- },
- {
-  "id": "shan-de-yinying",
-  "title": "山的阴影",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "1993年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说"
-  ],
-  "cover": "media/covers/shan-de-yinying.jpg",
-  "desc": "短篇小说集，一九九三年由马来西亚华文作家协会出版。",
-  "epub": "books/shan-de-yinying.epub",
-  "size": 512733,
-  "updated": "2026-11-13"
- },
- {
-  "id": "chenzhengxin-wenji",
-  "title": "陈政欣文集",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "1995年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说"
-  ],
-  "cover": "media/covers/chenzhengxin-wenji.jpg",
-  "desc": "「东南亚华文文学大系」马来西亚卷，鹭江出版社出版。",
-  "epub": "books/chenzhengxin-wenji.epub",
-  "size": 736704,
-  "updated": "2026-11-13"
- },
- {
-  "id": "czxxdwx",
-  "title": "陈政欣的微型",
-  "subtitle": "微型小说",
-  "type": "陈政欣丛书",
-  "year": "1988年",
-  "lang": "中文",
-  "tags": [
-   "微型小说"
-  ],
-  "cover": "media/covers/czxxdwx.jpg",
-  "desc": "微型小说集。棕榈丛书之十二，一九八八年十一月由 B.M. Paper Products Sdn. Bhd.（大山脚）出版。",
-  "epub": "books/czxxdwx.epub",
-  "size": 404849,
-  "updated": "2026-11-12"
- },
- {
-  "id": "sylt",
-  "title": "树与旅途",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "1986年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说"
-  ],
-  "cover": "media/covers/sylt.jpg",
-  "desc": "短篇小说集，棕榈出版社（Penerbitan Palas）出版。",
-  "epub": "books/sylt.epub",
-  "size": 747908,
-  "updated": "2026-11-12"
- },
- {
-  "id": "wuzhi-zhinei",
-  "title": "五指之内",
-  "subtitle": "诗集",
-  "type": "陈政欣丛书",
-  "year": "1983年",
-  "lang": "中文",
-  "tags": [
-   "现代诗",
-   "诗集"
-  ],
-  "cover": "media/covers/wuzhi-zhinei.jpg",
-  "desc": "诗集。卷首有代序《如来五指》，正文分四辑：无窗无户的石室及其他、如来、不题与寂寞、花的讯息，书末附创作年表。",
-  "epub": "books/wuzhi-zhinei.epub",
-  "size": 826580,
-  "updated": "2026-11-09"
- },
- {
-  "id": "qingtianbairiliangsousou",
-  "title": "青天白日凉飕飕",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "2010年",
-  "lang": "中文",
-  "tags": [
-   "短篇小说"
-  ],
-  "cover": "media/青天白日凉飕飕 封面-1.jpg",
-  "desc": "马华文学馆04",
-  "epub": "media/青天白日凉飕飕-2.epub",
-  "size": 439225,
-  "updated": "2026-11-15"
- },
- {
-  "id": "gushi",
-  "title": "窥视",
-  "subtitle": "中、短篇小说",
-  "type": "陈政欣丛书",
-  "year": "2010年",
-  "lang": "中文",
-  "cover": "media/窥视 封面.jpg",
-  "desc": "台湾秀威出版社",
-  "epub": "media/窥视（短篇小说集）.epub",
-  "size": 316709,
-  "updated": "2026-11-15"
- },
- {
-  "id": "hsdzs",
-  "title": "话说电子书",
-  "subtitle": "纯电子书制作",
-  "type": "纯电子书",
-  "year": "2011年",
-  "lang": "中文",
-  "cover": "media/话说电子书 封面.jpg",
-  "desc": "陈政欣电子丛书01     陈政欣电子书制作室",
-  "epub": "media/话说电子书（简体）.epub",
-  "size": 174980,
-  "updated": "2026-11-17"
- },
- {
-  "id": "dangyangshuixiang",
-  "title": "荡漾水乡",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "2013年",
-  "lang": "中文",
-  "cover": "media/封面.jpg",
-  "desc": "有人出版社出版  有名系列44",
-  "epub": "media/荡漾水乡（阅读版）.epub",
-  "size": 608048,
-  "updated": "2026-11-19"
- },
- {
-  "id": "fcwq",
-  "title": "风中文字",
-  "subtitle": "杂文集",
-  "type": "陈政欣丛书",
-  "year": "2013年",
-  "lang": "中文",
-  "cover": "media/封面-1.jpg",
-  "desc": "雪隆兴安会馆出版    金炎文丛（第二辑）03",
-  "epub": "media/风中文字（阅读版）.epub",
-  "size": 648147,
-  "updated": "2026-11-19"
- },
- {
-  "id": "wxrwj",
-  "title": "文学的武吉",
-  "subtitle": "散文集",
-  "type": "陈政欣丛书",
-  "year": "2014年",
-  "lang": "中文",
-  "cover": "media/封面-3.jpg",
-  "desc": "有人出版社出版    有名系列50",
-  "epub": "media/文学的武吉（阅读版）.epub",
-  "size": 766662,
-  "updated": "2026-11-19"
- },
- {
-  "id": "xsrwj",
-  "title": "小说的武吉",
-  "subtitle": "短篇小说",
-  "type": "陈政欣丛书",
-  "year": "2015年",
-  "lang": "中文",
-  "cover": "media/小说的武吉 封面.jpg",
-  "desc": "有人出版社出版    有名系列57",
-  "epub": "media/小说的武吉（简体版）.epub",
-  "size": 374122,
-  "updated": "2026-11-20"
- },
- {
-  "id": "zhoulian",
-  "title": "做脸",
-  "subtitle": "微型小说集",
-  "type": "陈政欣丛书",
-  "year": "2016年",
-  "lang": "中文",
-  "cover": "media/封面-4.jpg",
-  "desc": "马华文学馆出版       文学馆05",
-  "epub": "media/做脸（阅读版）.epub",
-  "size": 284981,
-  "updated": "2026-11-20"
- },
- {
-  "id": "sglb",
-  "title": "事关脸皮",
-  "subtitle": "小说 散文 剧本 合集",
-  "type": "陈政欣丛书",
-  "year": "2017年",
-  "lang": "中文",
-  "cover": "media/封面-5.jpg",
-  "desc": "大将出版社     马华文学大系13",
-  "epub": "media/事关脸皮（阅读版）.epub",
-  "size": 367895,
-  "updated": "2026-11-20"
- },
- {
-  "id": "lkye",
-  "title": "流光溢彩",
-  "subtitle": "短篇小说集",
-  "type": "陈政欣丛书",
-  "year": "2022年",
-  "lang": "中文",
-  "cover": "media/封面-6.jpg",
-  "desc": "有人出版社     有名系列113",
-  "epub": "media/流光溢彩（阅读版）.epub",
-  "size": 863962,
-  "updated": "2026-11-20"
- },
- {
-  "id": "czxsq",
-  "title": "陈政欣选集",
-  "subtitle": "作品选集",
-  "type": "陈政欣丛书",
-  "year": "2020年",
-  "lang": "中文",
-  "cover": "media/封面-7.jpg",
-  "desc": "南洋理工大学孔子学院出版    南洋华文文学奖丛书",
-  "epub": "media/陈政欣选集（阅读版）.epub",
-  "size": 1142110,
-  "updated": "2026-11-20"
- },
- {
-  "id": "csdscl",
-  "title": "镇上的三层楼",
-  "type": "陈政欣丛书",
-  "year": "2022年",
-  "lang": "中文",
-  "cover": "media/封面-8.jpg",
-  "desc": "潮州文学奖丛书之一      ",
-  "epub": "media/镇上的三层楼（阅读版）.epub",
-  "size": 212656,
-  "updated": "2026-11-20"
- },
- {
-  "id": "wujiyenqi",
-  "title": "武吉演义",
-  "subtitle": "长篇小说",
-  "type": "陈政欣丛书",
-  "year": "2023年",
-  "lang": "中文",
-  "cover": "media/封面（简体）.jpg",
-  "desc": "有人出版社出版       有名系列120",
-  "epub": "media/武吉演义_校订版.epub",
-  "size": 790808,
-  "updated": "2026-11-20"
- },
- {
-  "id": "wujiyishi",
-  "title": "武吉轶事",
-  "subtitle": "长篇小说",
-  "type": "陈政欣丛书",
-  "year": "2025年",
-  "lang": "中文",
-  "cover": "media/封面-9.jpg",
-  "desc": "有人出版社出版      有名系列151",
-  "epub": "media/武吉轶事（阅读版）.epub",
-  "size": 702287,
-  "updated": "2026-11-20"
- },
- {
-  "id": "murderataba",
-  "title": "美国书商公会谋杀案",
-  "subtitle": "翻译长篇小说（文字版）",
-  "type": "翻译作品",
-  "year": "1960年",
-  "lang": "中文",
-  "cover": "media/封面-10.jpg",
-  "desc": "Isaac Asimov 的侦探小说  文字版",
-  "epub": "media/美国书商公会谋杀案（简体）.epub",
-  "size": 250434,
-  "updated": "2026-11-25"
- }
+  {
+    "id": "hbzc",
+    "title": "湖滨茶座",
+    "subtitle": "中国报：专栏文章",
+    "type": "纯电子书",
+    "year": "1984年",
+    "lang": "中文",
+    "tags": [
+      "专栏文章"
+    ],
+    "cover": "media/hbzc-cover.jpg",
+    "desc": "中国报：《湖滨茶座》专栏",
+    "epub": "media/hbzc.epub",
+    "size": 6574044,
+    "updated": "2026-12-07"
+  },
+  {
+    "id": "mlsaws15",
+    "title": "马来西亚微型15家",
+    "subtitle": "微型小说选集",
+    "type": "马华文学丛书",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "微型小说选集"
+    ],
+    "cover": "media/mlsaws15-cover.jpg",
+    "desc": "微型小说选集   马来西亚华文作家协会出版",
+    "epub": "media/mlsaws15.epub",
+    "size": 866997,
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "mlsaws100",
+    "title": "马来西亚微型100",
+    "subtitle": "微型小说选集",
+    "type": "马华文学丛书",
+    "year": "2010年",
+    "lang": "中文",
+    "cover": "media/mlsaws100-cover.jpg",
+    "desc": "马来西亚微型小说集  马来西亚华文作家协会出版",
+    "epub": "media/mlsaws100.epub",
+    "size": 362434,
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "ndws",
+    "title": "1981年度文选",
+    "subtitle": "诗歌散文小说选集",
+    "type": "马华文学丛书",
+    "year": "1981年",
+    "lang": "中文",
+    "tags": [
+      "诗歌散文小说年度文选"
+    ],
+    "cover": "media/ndws-cover-2.jpg",
+    "desc": "威省客青文选2",
+    "epub": "media/ndws.epub",
+    "size": 3169800,
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "ssgdgs",
+    "title": "三叔公的故事",
+    "subtitle": "短篇小说比赛得奖作品集",
+    "type": "马华文学丛书",
+    "lang": "中文",
+    "tags": [
+      "得奖短篇小说集"
+    ],
+    "cover": "media/ssgdgs-cover.jpg",
+    "desc": "短篇小说比赛得奖作品集  威省客青文丛1",
+    "epub": "media/ssgdgs.epub",
+    "size": 4228596,
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "mshc",
+    "title": "暮色中",
+    "subtitle": "短篇小说",
+    "type": "武吉（大山脚）丛书",
+    "year": "1978年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/mshc-cover.jpg",
+    "desc": "棕榈丛书 7   棕榈出版社",
+    "epub": "media/mshc.epub",
+    "size": 1122113,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "sbdb",
+    "title": "萧冰短篇",
+    "subtitle": "短篇小说集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1975年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/sbdb-cover.jpg",
+    "desc": "棕榈丛书 6    棕榈出版社",
+    "epub": "media/sbdb.epub",
+    "size": 1241863,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ymsw",
+    "title": "游牧散文",
+    "type": "武吉（大山脚）丛书",
+    "year": "1975年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/ymsw-cover.jpg",
+    "desc": "棕榈丛书 5   棕榈出版社",
+    "epub": "media/ymsw.epub",
+    "size": 1116082,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "whytb",
+    "title": "i温祥英短篇",
+    "type": "武吉（大山脚）丛书",
+    "year": "1974年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说集"
+    ],
+    "cover": "media/whytb-cover.jpg",
+    "desc": "棕榈丛书 4   棕榈出版社",
+    "epub": "media/whytb.epub",
+    "size": 1101900,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "avoons",
+    "title": "艾文诗",
+    "subtitle": "新诗集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1973年",
+    "lang": "中文",
+    "tags": [
+      "新诗集"
+    ],
+    "cover": "media/avoons-cover.jpg",
+    "desc": "棕榈丛书 3  棕榈出版社",
+    "epub": "media/avoons.epub",
+    "size": 661394,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "bgausw",
+    "title": "冰谷散文",
+    "subtitle": "散文集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1973年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/bgausw-cover.jpg",
+    "desc": "棕榈丛书 2  棕榈出版社",
+    "epub": "media/bgausw.epub",
+    "size": 1179226,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "sthdb",
+    "title": "宋子衡短篇",
+    "subtitle": "短篇小说集",
+    "type": "武吉（大山脚）丛书",
+    "year": "1972年",
+    "lang": "中文",
+    "cover": "media/sthdb-cover.jpg",
+    "desc": "棕榈丛书 1  棕榈出版社",
+    "epub": "media/sthdb.epub",
+    "size": 1716511,
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "wxsx",
+    "title": "五十一点六三巴仙",
+    "subtitle": "微型小说集（未出版）",
+    "type": "纯电子书",
+    "year": "2015年",
+    "lang": "中文",
+    "tags": [
+      "微型小说集"
+    ],
+    "cover": "media/wxsx-cover.jpg",
+    "desc": "编辑好没出版的电子书",
+    "epub": "media/wxsx.epub",
+    "size": 218486,
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "hxtg",
+    "title": "海峡传奇",
+    "subtitle": "南洋华族历史电影剧本",
+    "type": "纯电子书",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "电影剧本"
+    ],
+    "cover": "media/hxtg-cover.jpg",
+    "desc": "改编处历史小说《青云亭传奇》原著：郑良树博士   编剧：陈政欣",
+    "epub": "media/hxtg.epub",
+    "size": 166931,
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "rccdlf",
+    "title": "冷场中的裸魂",
+    "subtitle": "悼念宋子衡文集",
+    "type": "纯电子书",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "悼念文集"
+    ],
+    "cover": "media/rccdlf-cover.jpg",
+    "desc": "陈政欣编制     陈政欣电子书制作室",
+    "epub": "media/rccdlf.epub",
+    "size": 940756,
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "yysg",
+    "title": "一叶小舟",
+    "subtitle": "散文集",
+    "type": "叶蕾丛书",
+    "year": "1999年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/yysg-cover.jpg",
+    "desc": "大马福联会学术文艺丛书",
+    "epub": "media/yysg.epub",
+    "size": 322944,
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "xfrjy",
+    "title": "像风的记忆",
+    "subtitle": "散文集",
+    "type": "叶蕾丛书",
+    "year": "1998年",
+    "lang": "中文",
+    "tags": [
+      "散文叙述"
+    ],
+    "cover": "media/xfrjy-cover.jpg",
+    "desc": "珠崖文学奖丛书之四    雪隆海南会馆出版",
+    "epub": "media/xfrjy.epub",
+    "size": 264596,
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "meidecj",
+    "title": "闰的错觉",
+    "subtitle": "短篇小说集",
+    "type": "叶蕾丛书",
+    "year": "1998年",
+    "lang": "中文",
+    "cover": "media/meidecj-cover.jpg",
+    "desc": "德麟文丛（第三辑）10  彩虹出版社出版",
+    "epub": "media/meidecj.epub",
+    "size": 285243,
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "nirenxin",
+    "title": "女人心",
+    "subtitle": "散文集",
+    "type": "叶蕾丛书",
+    "year": "1992年",
+    "lang": "中文",
+    "tags": [
+      "散文集"
+    ],
+    "cover": "media/nirenxin-cover.jpg",
+    "desc": "九十年代马华文学丛书24  马华华文作家协会出版",
+    "epub": "media/nirenxin.epub",
+    "size": 287419,
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "mhwx-23",
+    "title": "《马华文学》第23期",
+    "subtitle": "网络版双月刊 · 2014年12月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-23-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第23期（2014 年 12 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第23期.epub",
+    "size": 807494,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-22",
+    "title": "《马华文学》第22期",
+    "subtitle": "网络版双月刊 · 2014年10月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-22-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第22期（2014 年 10 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第22期.epub",
+    "size": 965297,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-21",
+    "title": "《马华文学》第21期",
+    "subtitle": "网络版双月刊 · 2014年8月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-21-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第21期（2014 年 8 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第21期.epub",
+    "size": 875611,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-20",
+    "title": "《马华文学》第20期",
+    "subtitle": "网络版双月刊 · 2014年6月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-20-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第20期（2014 年 6 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第20期.epub",
+    "size": 788182,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-19",
+    "title": "《马华文学》第19期",
+    "subtitle": "网络版双月刊 · 2014年4月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-19-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第19期（2014 年 4 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第19期.epub",
+    "size": 1144898,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-18",
+    "title": "《马华文学》第18期",
+    "subtitle": "网络版双月刊 · 2014年2月",
+    "type": "《马华文学》网络版",
+    "year": "2014年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-18-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第18期（2014 年 2 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第18期.epub",
+    "size": 1132914,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-17",
+    "title": "《马华文学》第17期",
+    "subtitle": "网络版双月刊 · 2013年12月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-17-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第17期（2013 年 12 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第17期.epub",
+    "size": 1640620,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-16",
+    "title": "《马华文学》第16期",
+    "subtitle": "网络版双月刊 · 2013年10月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-16-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第16期（2013 年 10 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第16期.epub",
+    "size": 1091105,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-15",
+    "title": "《马华文学》第15期",
+    "subtitle": "网络版双月刊 · 2013年8月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-15-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第15期（2013 年 8 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第15期.epub",
+    "size": 1022914,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-14",
+    "title": "《马华文学》第14期",
+    "subtitle": "网络版双月刊 · 2013年6月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-14-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第14期（2013 年 6 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第14期.epub",
+    "size": 1584512,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-13",
+    "title": "《马华文学》第13期",
+    "subtitle": "网络版双月刊 · 2013年4月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-13-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第13期（2013 年 4 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第13期.epub",
+    "size": 1369761,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-12",
+    "title": "《马华文学》第12期",
+    "subtitle": "网络版双月刊 · 2013年2月",
+    "type": "《马华文学》网络版",
+    "year": "2013年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-12-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第12期（2013 年 2 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第12期.epub",
+    "size": 1044131,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-11",
+    "title": "《马华文学》第11期",
+    "subtitle": "网络版双月刊 · 2012年12月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-11-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第11期（2012 年 12 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第11期.epub",
+    "size": 1225413,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-10",
+    "title": "《马华文学》第10期",
+    "subtitle": "网络版双月刊 · 2012年10月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-10-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第10期（2012 年 10 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第10期.epub",
+    "size": 1452690,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-09",
+    "title": "《马华文学》第9期",
+    "subtitle": "网络版双月刊 · 2012年8月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-09-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第9期（2012 年 8 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第9期.epub",
+    "size": 955765,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-08",
+    "title": "《马华文学》第8期",
+    "subtitle": "网络版双月刊 · 2012年6月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-08-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第8期（2012 年 6 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第8期.epub",
+    "size": 1162332,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-07",
+    "title": "《马华文学》第7期",
+    "subtitle": "网络版双月刊 · 2012年4月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-07-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第7期（2012 年 4 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第7期.epub",
+    "size": 1285469,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-06",
+    "title": "《马华文学》第6期",
+    "subtitle": "网络版双月刊 · 2012年2月",
+    "type": "《马华文学》网络版",
+    "year": "2012年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-06-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第6期（2012 年 2 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第6期.epub",
+    "size": 1112414,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-05",
+    "title": "《马华文学》第5期",
+    "subtitle": "网络版双月刊 · 2011年12月",
+    "type": "《马华文学》网络版",
+    "year": "2011年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-05-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第5期（2011 年 12 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第5期.epub",
+    "size": 1056924,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-04",
+    "title": "《马华文学》第4期",
+    "subtitle": "网络版双月刊 · 2011年10月",
+    "type": "《马华文学》网络版",
+    "year": "2011年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-04-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第4期（2011 年 10 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第4期.epub",
+    "size": 618346,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-03",
+    "title": "《马华文学》第3期",
+    "subtitle": "网络版双月刊 · 2011年9月",
+    "type": "《马华文学》网络版",
+    "year": "2011年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-03-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第3期（2011 年 9 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第3期.epub",
+    "size": 538821,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-02",
+    "title": "《马华文学》第2期",
+    "subtitle": "网络版双月刊 · 2011年8月",
+    "type": "《马华文学》网络版",
+    "year": "2011年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-02-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊第2期（2011 年 8 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版第2期.epub",
+    "size": 511976,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "mhwx-01",
+    "title": "《马华文学》创刊号",
+    "subtitle": "网络版双月刊 · 2011年7月",
+    "type": "《马华文学》网络版",
+    "year": "2011年",
+    "lang": "中文",
+    "tags": [
+      "马华文学",
+      "期刊",
+      "网络版"
+    ],
+    "cover": "media/mhwx-01-cover.jpg",
+    "desc": "马来西亚华文作家协会《马华文学》网络版双月刊创刊号（2011 年 7 月）。协会刊物原文在线阅读版。",
+    "epub": "media/马华文学网络版创刊号.epub",
+    "size": 575527,
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "notice-2026-11-21",
+    "title": "书房文告 21-11-2026",
+    "subtitle": "第一阶段 18 本上线",
+    "type": "书房文告",
+    "year": "2026年",
+    "lang": "中文",
+    "tags": [
+      "书房文告",
+      "网站进度"
+    ],
+    "cover": "media/notice-2026-11-21-cover.jpg",
+    "desc": "私人网站《陈政欣的书房》构建框架 1.0 基本架构已经完成。18 本实体印刷本的封面相继亮相，第一阶段的 epub 电子书制作完成并全部上线，2026 年 11 月 21 日正式开放。接着将上载翻译作品、纯电子书，以及发表在报章而未成书的作品与资料。",
+    "pdf": "media/notice-2026-11-21.pdf",
+    "size": 48227,
+    "updated": "2026-11-26"
+  },
+  {
+    "id": "notice-2026-11-25",
+    "title": "书房文告 25-11-2026",
+    "subtitle": "五本翻译小说的来历",
+    "type": "书房文告",
+    "year": "2026年",
+    "lang": "中文",
+    "tags": [
+      "书房文告",
+      "翻译"
+    ],
+    "cover": "media/notice-2026-11-25-cover.jpg",
+    "desc": "80 年代翻译的五本美国通俗小说：《杀手》《赤裸的脸》《要不要告诉总统》《大骗局》《美国书商公会谋杀案》。前四本曾在《南洋商报》小说版连载，剪报影印成 epub，封面采用皇冠版（《赤裸的脸》用英文原版）；第五本因版权原因从未出版，以翻译文字版存入书房作纪念。译作笔名陈欣。",
+    "pdf": "media/notice-2026-11-25.pdf",
+    "size": 66151,
+    "updated": "2026-11-26"
+  },
+  {
+    "id": "stiletto",
+    "title": "杀手",
+    "subtitle": "翻译长篇小说（影印本）",
+    "type": "翻译作品",
+    "year": "1981年",
+    "lang": "中文",
+    "tags": [
+      "翻译",
+      "长篇小说",
+      "影印本"
+    ],
+    "cover": "media/stiletto-cover.jpg",
+    "desc": "皇冠丛书第807种　当代名著精选61。哈罗德·罗宾斯原著，南洋商报连载，剪报影印本。",
+    "epub": "media/stiletto.epub",
+    "size": 4072050,
+    "updated": "2026-11-25"
+  },
+  {
+    "id": "naked-face",
+    "title": "赤裸的脸",
+    "subtitle": "翻译长篇小说（影印本）",
+    "type": "翻译作品",
+    "year": "1982年",
+    "lang": "中文",
+    "tags": [
+      "翻译",
+      "长篇小说",
+      "影印本"
+    ],
+    "cover": "media/naked-face-cover.jpg",
+    "desc": "西德尼·谢尔顿原著，剪报影印本，南洋商报连载。",
+    "epub": "media/naked-face.epub",
+    "size": 4603963,
+    "updated": "2026-11-25"
+  },
+  {
+    "id": "tell-the-president",
+    "title": "要不要告诉总统",
+    "subtitle": "翻译长篇小说（影印本）",
+    "type": "翻译作品",
+    "year": "1983年",
+    "lang": "中文",
+    "tags": [
+      "翻译",
+      "长篇小说",
+      "影印本"
+    ],
+    "cover": "media/tell-the-president-cover.jpg",
+    "desc": "皇冠丛书第896种　当代名著精选131。杰弗里·阿切尔原著，南洋商报连载，剪报影印本。",
+    "epub": "media/tell-the-president.epub",
+    "size": 6237983,
+    "updated": "2026-11-25"
+  },
+  {
+    "id": "the-big-con",
+    "title": "大骗局",
+    "subtitle": "翻译长篇小说（影印本）",
+    "type": "翻译作品",
+    "year": "1986年",
+    "lang": "中文",
+    "tags": [
+      "翻译",
+      "长篇小说",
+      "影印本"
+    ],
+    "cover": "media/the-big-con-cover.jpg",
+    "desc": "皇冠丛书第1268种　当代名著精选301。杰弗里·阿切尔原著，南洋商报连载，剪报影印本。",
+    "epub": "media/the-big-con.epub",
+    "size": 6348619,
+    "updated": "2026-11-25"
+  },
+  {
+    "id": "shan-de-yinying",
+    "title": "山的阴影",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "1993年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说"
+    ],
+    "cover": "media/covers/shan-de-yinying.jpg",
+    "desc": "短篇小说集，一九九三年由马来西亚华文作家协会出版。",
+    "epub": "books/shan-de-yinying.epub",
+    "size": 512733,
+    "updated": "2026-11-13"
+  },
+  {
+    "id": "chenzhengxin-wenji",
+    "title": "陈政欣文集",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "1995年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说"
+    ],
+    "cover": "media/covers/chenzhengxin-wenji.jpg",
+    "desc": "「东南亚华文文学大系」马来西亚卷，鹭江出版社出版。",
+    "epub": "books/chenzhengxin-wenji.epub",
+    "size": 736704,
+    "updated": "2026-11-13"
+  },
+  {
+    "id": "czxxdwx",
+    "title": "陈政欣的微型",
+    "subtitle": "微型小说",
+    "type": "陈政欣丛书",
+    "year": "1988年",
+    "lang": "中文",
+    "tags": [
+      "微型小说"
+    ],
+    "cover": "media/covers/czxxdwx.jpg",
+    "desc": "微型小说集。棕榈丛书之十二，一九八八年十一月由 B.M. Paper Products Sdn. Bhd.（大山脚）出版。",
+    "epub": "books/czxxdwx.epub",
+    "size": 404849,
+    "updated": "2026-11-12"
+  },
+  {
+    "id": "sylt",
+    "title": "树与旅途",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "1986年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说"
+    ],
+    "cover": "media/covers/sylt.jpg",
+    "desc": "短篇小说集，棕榈出版社（Penerbitan Palas）出版。",
+    "epub": "books/sylt.epub",
+    "size": 747908,
+    "updated": "2026-11-12"
+  },
+  {
+    "id": "wuzhi-zhinei",
+    "title": "五指之内",
+    "subtitle": "诗集",
+    "type": "陈政欣丛书",
+    "year": "1983年",
+    "lang": "中文",
+    "tags": [
+      "现代诗",
+      "诗集"
+    ],
+    "cover": "media/covers/wuzhi-zhinei.jpg",
+    "desc": "诗集。卷首有代序《如来五指》，正文分四辑：无窗无户的石室及其他、如来、不题与寂寞、花的讯息，书末附创作年表。",
+    "epub": "books/wuzhi-zhinei.epub",
+    "size": 826580,
+    "updated": "2026-11-09"
+  },
+  {
+    "id": "qingtianbairiliangsousou",
+    "title": "青天白日凉飕飕",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "2010年",
+    "lang": "中文",
+    "tags": [
+      "短篇小说"
+    ],
+    "cover": "media/青天白日凉飕飕 封面-1.jpg",
+    "desc": "马华文学馆04",
+    "epub": "media/青天白日凉飕飕-2.epub",
+    "size": 439225,
+    "updated": "2026-11-15"
+  },
+  {
+    "id": "gushi",
+    "title": "窥视",
+    "subtitle": "中、短篇小说",
+    "type": "陈政欣丛书",
+    "year": "2010年",
+    "lang": "中文",
+    "cover": "media/窥视 封面.jpg",
+    "desc": "台湾秀威出版社",
+    "epub": "media/窥视（短篇小说集）.epub",
+    "size": 316709,
+    "updated": "2026-11-15"
+  },
+  {
+    "id": "hsdzs",
+    "title": "话说电子书",
+    "subtitle": "纯电子书制作",
+    "type": "纯电子书",
+    "year": "2011年",
+    "lang": "中文",
+    "cover": "media/话说电子书 封面.jpg",
+    "desc": "陈政欣电子丛书01     陈政欣电子书制作室",
+    "epub": "media/话说电子书（简体）.epub",
+    "size": 174980,
+    "updated": "2026-11-17"
+  },
+  {
+    "id": "dangyangshuixiang",
+    "title": "荡漾水乡",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "2013年",
+    "lang": "中文",
+    "cover": "media/封面.jpg",
+    "desc": "有人出版社出版  有名系列44",
+    "epub": "media/荡漾水乡（阅读版）.epub",
+    "size": 608048,
+    "updated": "2026-11-19"
+  },
+  {
+    "id": "fcwq",
+    "title": "风中文字",
+    "subtitle": "杂文集",
+    "type": "陈政欣丛书",
+    "year": "2013年",
+    "lang": "中文",
+    "cover": "media/封面-1.jpg",
+    "desc": "雪隆兴安会馆出版    金炎文丛（第二辑）03",
+    "epub": "media/风中文字（阅读版）.epub",
+    "size": 648147,
+    "updated": "2026-11-19"
+  },
+  {
+    "id": "wxrwj",
+    "title": "文学的武吉",
+    "subtitle": "散文集",
+    "type": "陈政欣丛书",
+    "year": "2014年",
+    "lang": "中文",
+    "cover": "media/封面-3.jpg",
+    "desc": "有人出版社出版    有名系列50",
+    "epub": "media/文学的武吉（阅读版）.epub",
+    "size": 766662,
+    "updated": "2026-11-19"
+  },
+  {
+    "id": "xsrwj",
+    "title": "小说的武吉",
+    "subtitle": "短篇小说",
+    "type": "陈政欣丛书",
+    "year": "2015年",
+    "lang": "中文",
+    "cover": "media/小说的武吉 封面.jpg",
+    "desc": "有人出版社出版    有名系列57",
+    "epub": "media/小说的武吉（简体版）.epub",
+    "size": 374122,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "zhoulian",
+    "title": "做脸",
+    "subtitle": "微型小说集",
+    "type": "陈政欣丛书",
+    "year": "2016年",
+    "lang": "中文",
+    "cover": "media/封面-4.jpg",
+    "desc": "马华文学馆出版       文学馆05",
+    "epub": "media/做脸（阅读版）.epub",
+    "size": 284981,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "sglb",
+    "title": "事关脸皮",
+    "subtitle": "小说 散文 剧本 合集",
+    "type": "陈政欣丛书",
+    "year": "2017年",
+    "lang": "中文",
+    "cover": "media/封面-5.jpg",
+    "desc": "大将出版社     马华文学大系13",
+    "epub": "media/事关脸皮（阅读版）.epub",
+    "size": 367895,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "lkye",
+    "title": "流光溢彩",
+    "subtitle": "短篇小说集",
+    "type": "陈政欣丛书",
+    "year": "2022年",
+    "lang": "中文",
+    "cover": "media/封面-6.jpg",
+    "desc": "有人出版社     有名系列113",
+    "epub": "media/流光溢彩（阅读版）.epub",
+    "size": 863962,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "czxsq",
+    "title": "陈政欣选集",
+    "subtitle": "作品选集",
+    "type": "陈政欣丛书",
+    "year": "2020年",
+    "lang": "中文",
+    "cover": "media/封面-7.jpg",
+    "desc": "南洋理工大学孔子学院出版    南洋华文文学奖丛书",
+    "epub": "media/陈政欣选集（阅读版）.epub",
+    "size": 1142110,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "csdscl",
+    "title": "镇上的三层楼",
+    "type": "陈政欣丛书",
+    "year": "2022年",
+    "lang": "中文",
+    "cover": "media/封面-8.jpg",
+    "desc": "潮州文学奖丛书之一      ",
+    "epub": "media/镇上的三层楼（阅读版）.epub",
+    "size": 212656,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "wujiyenqi",
+    "title": "武吉演义",
+    "subtitle": "长篇小说",
+    "type": "陈政欣丛书",
+    "year": "2023年",
+    "lang": "中文",
+    "cover": "media/封面（简体）.jpg",
+    "desc": "有人出版社出版       有名系列120",
+    "epub": "media/武吉演义_校订版.epub",
+    "size": 790808,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "wujiyishi",
+    "title": "武吉轶事",
+    "subtitle": "长篇小说",
+    "type": "陈政欣丛书",
+    "year": "2025年",
+    "lang": "中文",
+    "cover": "media/封面-9.jpg",
+    "desc": "有人出版社出版      有名系列151",
+    "epub": "media/武吉轶事（阅读版）.epub",
+    "size": 702287,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "murderataba",
+    "title": "美国书商公会谋杀案",
+    "subtitle": "翻译长篇小说（文字版）",
+    "type": "翻译作品",
+    "year": "1960年",
+    "lang": "中文",
+    "cover": "media/封面-10.jpg",
+    "desc": "Isaac Asimov 的侦探小说  文字版",
+    "epub": "media/美国书商公会谋杀案（简体）.epub",
+    "size": 250434,
+    "updated": "2026-11-25"
+  }
 ]
