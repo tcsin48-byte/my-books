@@ -422,15 +422,16 @@
         const layVal = layMeta ? String(layMeta.textContent || "").trim() : "";
         if (layVal === "pre-paginated") st.fixed = true;
         if (!st.fixed) {
-          /* 兜底：OPF 没写 rendition 时，看正文是不是「每页只有一张图、几乎无字」 */
-          const pictureOnly = chapters.every((c) => {
+          /* 兜底：OPF 没写 rendition 时，看正文是不是「每页只有一张图、几乎无字」。
+             允许夹几张文字页（书名页、制作说明），八成以上是单图页即按影印本处理 */
+          const picCount = chapters.filter((c) => {
             const plain = String(c.html)
               .replace(/<(script|style)[\s\S]*?<\/\1>/gi, "")
               .replace(/<[^>]*>/g, "")
               .replace(/&nbsp;|\s/g, "");
             return plain.length < 30 && /<img|<image/i.test(c.html);
-          });
-          if (pictureOnly) st.fixed = true;
+          }).length;
+          if (chapters.length && picCount / chapters.length >= 0.8) st.fixed = true;
         }
 
         st.chapters = chapters;
@@ -666,6 +667,15 @@
         box.className = "fixedbook";
         st.chapters.forEach((c, i) => {
           const fig = document.createElement("div");
+          const hasImg = /<(?:img|image)\b/i.test(c.html);
+          if (!hasImg) {
+            /* 影印本夹带的文字页（书名页、制作说明）：.fixedpage 是 flex 横排，
+               直接塞 h1 + p 会挤成一行，须包一层可滚动的文字栏 */
+            fig.className = "fixedpage fxtext" + (i === 0 ? " on" : "");
+            fig.innerHTML = '<div class="fx-inner">' + c.html + "</div>";
+            box.appendChild(fig);
+            return;
+          }
           fig.className = "fixedpage" + (i === 0 ? " on" : "");
           fig.innerHTML = c.html;
           Array.prototype.forEach.call(fig.getElementsByTagName("img"), (img) => {

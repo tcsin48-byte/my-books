@@ -414,6 +414,33 @@ button, input, select { font-family: var(--sans); font-size: 15px; }
   margin: 0 auto;
 }
 
+/* 影印本夹带的文字页（书名页 / 制作说明）：单栏居中，超长可上下滚动 */
+#viewer .fixedpage.fxtext {
+  padding: 5% 6%;
+  box-sizing: border-box;
+}
+#viewer .fixedpage.fxtext > .fx-inner {
+  display: block;
+  align-items: initial;
+  justify-content: initial;
+  width: 100%;
+  max-width: 34em;
+  max-height: 100%;
+  overflow-y: auto;
+  text-align: center;
+  line-height: 1.95;
+  font-size: 15px;
+  -webkit-overflow-scrolling: touch;
+}
+#viewer .fixedpage.fxtext .fx-inner h1 {
+  font-size: 1.5em;
+  font-weight: normal;
+  letter-spacing: 0.2em;
+  margin: 0 0 1.1em;
+}
+#viewer .fixedpage.fxtext .fx-inner p { margin: 0.45em 0; }
+#viewer .fixedpage.fxtext .fx-inner p.sm { font-size: 0.84em; opacity: 0.7; }
+
 /* 页数 */
 .reader-bar .pageinfo {
   flex: 0 0 auto;
